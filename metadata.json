@@ -1,0 +1,6 @@
+{
+  "name": "CSE 2631 Individual Lab Solutions",
+  "description": "Standalone Java programs, algorithms, complexity analyses, and live interactive runners for all 27 problems across 6 CSE 2631 Algorithm Analysis and Design-1 lab sheets, built without Java Collections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
